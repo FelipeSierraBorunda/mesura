@@ -3,32 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mesura</title>
-<meta name="description" content="Mesura: apps sencillas para organizar tu vida. Viajes te ayuda a planear tus viajes día por día.">
+<title>Mesura · Apps para ordenar tu tiempo, tu dinero y tus planes</title>
+<meta name="description" content="Mesura es un estudio independiente de México que crea apps claras, privadas y que funcionan sin internet para organizar tu vida.">
+<meta property="og:title" content="Mesura">
+<meta property="og:description" content="Apps claras y privadas para ordenar tu tiempo, tu dinero y tus planes.">
+<meta name="theme-color" content="#071c38">
+<link rel="icon" href="img/logo.svg">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main>
-  <nav>
-    <a class="marca" href="./" aria-current="page">Mesura</a>
-    <a href="privacidad.html">Privacidad</a>
-    <a href="condiciones.html">Condiciones</a>
-  </nav>
 
-  <h1>Mesura</h1>
-  <p class="sub">Apps sencillas para organizar tu vida, hechas con cuidado y sin publicidad.</p>
-
-  <div class="tarjeta">
-    <h2>Viajes</h2>
-    <p>Planea tus viajes día por día: lugares, horarios, traslados y lo que vas a gastar, en las monedas de tu viaje. Todo vive en tu teléfono, así que es rápida y funciona sin internet; con tu cuenta, además, tus viajes se guardan en línea y los ves en otro dispositivo.</p>
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="./" aria-current="page"><img src="img/logo.svg" alt="">Mesura</a>
+    <ul class="menu">
+      <li><a href="#apps">Apps</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#privacidad">Privacidad y seguridad</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="boton" href="#apps">Conoce las apps</a>
   </div>
+</header>
 
-  <h2>Contacto</h2>
-  <p>¿Dudas, sugerencias o quieres borrar tus datos? Escríbenos a <a href="mailto:felipesierraborunda@gmail.com">felipesierraborunda@gmail.com</a>.</p>
+<main>
+  <section class="portada">
+    <div class="contenedor">
+      <span class="pildora">Hecho en México · Sin publicidad que te rastree</span>
+      <h1>Mide lo que importa. Vive con mesura.</h1>
+      <p>Creamos apps claras y privadas para ordenar tu tiempo, tu dinero y tus planes. Funcionan aunque no tengas internet y tus datos siempre son tuyos.</p>
+      <div class="acciones">
+        <a class="boton" href="#apps">Ver las apps</a>
+        <a class="boton claro" href="#nosotros">Quiénes somos</a>
+      </div>
+    </div>
+    <img class="portada-logo" src="img/logo.svg" alt="Logo de Mesura">
+  </section>
 
-  <footer>
-    Mesura · <a href="privacidad.html">Aviso de privacidad</a> · <a href="condiciones.html">Condiciones del servicio</a>
-  </footer>
+  <section class="bloque" id="apps">
+    <div class="contenedor">
+      <div class="titulo-seccion aparece">
+        <span class="ante">Nuestras apps</span>
+        <h2><span data-numero-apps>Tres</span> apps, una misma forma de hacer las cosas</h2>
+        <p>Cada una resuelve una parte de tu día con lo justo y necesario. Una sola cuenta te sirve para todas.</p>
+      </div>
+      <div class="rejilla-apps aparece" data-tarjetas></div>
+      <div data-banners></div>
+    </div>
+  </section>
+
+  <section class="bloque banda" id="nosotros">
+    <div class="contenedor">
+      <div class="dos">
+        <div class="aparece">
+          <div class="titulo-seccion" style="margin-bottom:24px">
+            <span class="ante">Quiénes somos</span>
+            <h2>Un estudio pequeño con una idea clara</h2>
+          </div>
+          <p class="texto-grande">Mesura es un estudio independiente de México que diseña y desarrolla apps para el día a día.</p>
+          <p style="color:var(--suave)">Nacimos de una necesidad propia: llevar las cuentas, los pendientes y los viajes sin hojas de cálculo, sin anuncios y sin entregar nuestros datos a cambio. Cada app se diseña con el mismo cuidado: pocas funciones, muy bien hechas, y una experiencia que se siente en casa en tu iPhone.</p>
+        </div>
+        <div class="mision aparece">
+          <h3>Misión</h3>
+          <p>Ayudar a las personas a medir y ordenar lo que importa con herramientas claras, privadas y bonitas.</p>
+          <h3>Visión</h3>
+          <p>Ser el lugar donde organizas tu vida entera, con apps que trabajan juntas y te respetan.</p>
+          <h3>Objetivo</h3>
+          <p>Que cada persona sepa, de un vistazo, cómo va su día: qué toca, cuánto tiene y qué sigue.</p>
+        </div>
+      </div>
+
+      <div class="titulo-seccion aparece" style="margin-top:88px">
+        <span class="ante">Lo que nos guía</span>
+        <h2>Nuestros valores</h2>
+      </div>
+      <div class="rejilla aparece">
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></svg></div><h3>Claridad</h3><p>Un número, una decisión. Si algo necesita explicación, lo hacemos más simple.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg></div><h3>Privacidad</h3><p>Tus datos son tuyos. No los vendemos ni los usamos para mostrarte publicidad.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Primero tu teléfono</h3><p>Todo se guarda primero en tu dispositivo: rápido y sin depender de internet.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><h3>Hecho con cuidado</h3><p>Diseño nativo, detalles pulidos y escuchar a quien usa las apps.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloque" id="privacidad">
+    <div class="contenedor">
+      <div class="titulo-seccion aparece">
+        <span class="ante">Privacidad y seguridad</span>
+        <h2>Tu información, bajo tu control</h2>
+        <p>Así cuidamos lo que guardas en <span data-lista-apps>nuestras apps</span>.</p>
+      </div>
+      <div class="rejilla aparece">
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg></div><h3>Cada quien ve lo suyo</h3><p>Con tu cuenta, tus datos se guardan cifrados en tránsito y solo tu cuenta puede leerlos.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Sin rastreo</h3><p>No usamos herramientas de rastreo ni compartimos tu información con anunciantes.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></div><h3>Borra todo cuando quieras</h3><p>Puedes eliminar tu cuenta y tus datos desde la misma app, en cualquier momento.</p></div>
+        <div class="cuadro"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg></div><h3>Sin conectar tu banco</h3><p>Nunca te pedimos contraseñas de tu banco: tú decides qué anotar.</p></div>
+      </div>
+      <p class="aparece" style="margin-top:28px"><a href="privacidad.html">Leer el aviso de privacidad completo →</a> &nbsp; <a href="condiciones.html">Condiciones del servicio →</a></p>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="contenedor">
+      <div class="llamada aparece">
+        <h2>¿Tienes una idea o una duda?</h2>
+        <p>Escríbenos: leemos cada mensaje. También puedes pedirnos borrar tus datos por este medio.</p>
+        <a class="boton" data-correo href="#">Escríbenos</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="columnas">
+      <div>
+        <a class="marca" href="./"><img src="img/logo.svg" alt="">Mesura</a>
+        <p style="margin-top:12px;max-width:34ch">Apps claras y privadas para ordenar tu tiempo, tu dinero y tus planes.</p>
+      </div>
+      <div><h4>Apps</h4><ul data-menu-apps></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="./#nosotros">Nosotros</a></li><li><a href="./#privacidad">Seguridad</a></li><li><a href="./#contacto">Contacto</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacidad.html">Aviso de privacidad</a></li><li><a href="condiciones.html">Condiciones</a></li></ul></div>
+    </div>
+    <div class="legal">© <span data-anio>2026</span> Mesura. Hecho en México.</div>
+  </div>
+</footer>
+
+<script src="apps.js"></script>
+<script>
+  const ob = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("visto"); ob.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll(".aparece").forEach((el) => ob.observe(el));
+</script>
 </body>
 </html>

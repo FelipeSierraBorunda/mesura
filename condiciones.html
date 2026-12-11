@@ -4,25 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Condiciones del servicio · Mesura</title>
+<link rel="icon" href="img/logo.svg">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main>
-  <nav>
-    <a class="marca" href="./">Mesura</a>
-    <a href="privacidad.html">Privacidad</a>
-    <a href="condiciones.html" aria-current="page">Condiciones</a>
-  </nav>
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="./"><img src="img/logo.svg" alt="">Mesura</a>
+    <ul class="menu">
+      <li><a href="./#apps">Apps</a></li>
+      <li><a href="./#nosotros">Nosotros</a></li>
+      <li><a href="privacidad.html">Privacidad</a></li>
+      <li><a href="condiciones.html" aria-current="page">Condiciones</a></li>
+    </ul>
+    <a class="boton" href="./#contacto">Contacto</a>
+  </div>
+</header>
+<main class="legal-pagina">
 
   <h1>Condiciones del servicio</h1>
-  <p class="sub">Última actualización: 6 de diciembre de 2026</p>
+  <p class="sub">Última actualización: 7 de diciembre de 2026</p>
+  <nav class="indice" aria-label="En esta página"><strong>En esta página</strong><a href="#el-servicio">El servicio</a><a href="#tu-cuenta">Tu cuenta</a><a href="#tu-contenido">Tu contenido</a><a href="#informacion-de-referencia">Información de referencia</a><a href="#finanzas" data-app="finanzas">Finanzas</a><a href="#disponibilidad">Disponibilidad</a><a href="#uso-aceptable">Uso aceptable</a><a href="#cambios">Cambios</a><a href="#ley-aplicable">Ley aplicable</a><a href="#contacto">Contacto</a></nav>
 
-  <p>Estas condiciones aplican a las apps de Mesura, empezando por <strong>Viajes</strong>. Al usarlas, aceptas lo que dice esta página.</p>
+  <p>Estas condiciones aplican a las apps de Mesura, empezando por <strong data-app="viajes">Viajes</strong>. Al usarlas, aceptas lo que dice esta página.</p>
 
-  <h2>El servicio</h2>
+  <h2 id="el-servicio">El servicio</h2>
   <p>Viajes te ayuda a planear viajes: lugares, horarios, traslados y gastos. Para crear planes y viajes necesitas una cuenta. Todo se guarda en tu dispositivo y, además, en línea para verlo en otros dispositivos.</p>
 
-  <h2>Tu cuenta</h2>
+  <h2 id="tu-cuenta">Tu cuenta</h2>
   <ul>
     <li>Entras con tu cuenta de Google o de Apple; eres responsable de mantenerla segura.</li>
     <li>Puedes exportar tus viajes, cerrar sesión o eliminar tu cuenta cuando quieras desde la app (Ajustes › tu perfil › engrane).</li>
@@ -30,30 +39,44 @@
     <li>Podemos suspender una cuenta que se use para dañar el servicio o a otras personas.</li>
   </ul>
 
-  <h2>Tu contenido</h2>
+  <h2 id="tu-contenido">Tu contenido</h2>
   <p>Lo que escribes en la app es tuyo. Solo lo usamos para guardarlo, sincronizarlo y mostrártelo, como explica el <a href="privacidad.html">aviso de privacidad</a>.</p>
 
-  <h2>Información de referencia</h2>
+  <h2 id="informacion-de-referencia">Información de referencia</h2>
   <p>Los tiempos de traslado, horarios, fotos, descripciones y tipos de cambio vienen de servicios externos y son aproximados. Confirma lo importante (horarios de apertura, reservaciones, precios, requisitos de viaje) con la fuente oficial antes de tomar decisiones. No somos responsables de pérdidas por usar esa información.</p>
 
-  <h2>Disponibilidad</h2>
+  <h2 id="finanzas" data-app="finanzas">Finanzas</h2>
+  <p>Finanzas es una herramienta para organizar tu dinero personal. No es un banco, no se conecta a tu banco, no mueve dinero real y no da asesoría financiera, fiscal ni de inversión. Sus cuentas (límite diario, apartados, tarjetas, ahorro) dependen de lo que tú anotas: compáralas con tu banco antes de decidir. Los precios de acciones y el tipo de cambio vienen de servicios externos, pueden tardar o fallar y son solo de referencia. La cuenta es opcional; si entras, guardamos una copia en línea de tus datos para que puedas recuperarlos.</p>
+
+  <h2 id="disponibilidad">Disponibilidad</h2>
   <p>Tus viajes viven en tu teléfono, así que la app funciona aunque no haya internet; la copia en línea se actualiza cuando hay señal y puede tener interrupciones. Te recomendamos no depender solo de ella para información crítica. El servicio se ofrece "tal cual", sin garantías de que esté libre de errores.</p>
 
-  <h2>Uso aceptable</h2>
+  <h2 id="uso-aceptable">Uso aceptable</h2>
   <p>No intentes acceder a datos de otras personas, interferir con el servicio ni usarlo para algo ilegal.</p>
 
-  <h2>Cambios</h2>
+  <h2 id="cambios">Cambios</h2>
   <p>Podemos actualizar la app y estas condiciones. Si el cambio es importante, actualizaremos esta página y lo avisaremos en la app. Si sigues usándola, aceptas la versión nueva.</p>
 
-  <h2>Ley aplicable</h2>
+  <h2 id="ley-aplicable">Ley aplicable</h2>
   <p>Estas condiciones se rigen por las leyes de México.</p>
 
-  <h2>Contacto</h2>
+  <h2 id="contacto">Contacto</h2>
   <p><a href="mailto:felipesierraborunda@gmail.com">felipesierraborunda@gmail.com</a></p>
-
-  <footer>
-    Mesura · <a href="./">Inicio</a> · <a href="privacidad.html">Aviso de privacidad</a>
-  </footer>
 </main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="columnas">
+      <div>
+        <a class="marca" href="./"><img src="img/logo.svg" alt="">Mesura</a>
+        <p style="margin-top:12px;max-width:34ch">Apps claras y privadas para ordenar tu tiempo, tu dinero y tus planes.</p>
+      </div>
+      <div><h4>Apps</h4><ul data-menu-apps></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="./#nosotros">Nosotros</a></li><li><a href="./#privacidad">Seguridad</a></li><li><a href="./#contacto">Contacto</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacidad.html">Aviso de privacidad</a></li><li><a href="condiciones.html">Condiciones</a></li></ul></div>
+    </div>
+    <div class="legal">© <span data-anio>2026</span> Mesura. Hecho en México.</div>
+  </div>
+</footer>
+<script src="apps.js"></script>
 </body>
 </html>

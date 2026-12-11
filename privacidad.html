@@ -4,25 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aviso de privacidad · Mesura</title>
+<link rel="icon" href="img/logo.svg">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main>
-  <nav>
-    <a class="marca" href="./">Mesura</a>
-    <a href="privacidad.html" aria-current="page">Privacidad</a>
-    <a href="condiciones.html">Condiciones</a>
-  </nav>
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="marca" href="./"><img src="img/logo.svg" alt="">Mesura</a>
+    <ul class="menu">
+      <li><a href="./#apps">Apps</a></li>
+      <li><a href="./#nosotros">Nosotros</a></li>
+      <li><a href="privacidad.html" aria-current="page">Privacidad</a></li>
+      <li><a href="condiciones.html">Condiciones</a></li>
+    </ul>
+    <a class="boton" href="./#contacto">Contacto</a>
+  </div>
+</header>
+<main class="legal-pagina">
 
   <h1>Aviso de privacidad</h1>
-  <p class="sub">Última actualización: 6 de diciembre de 2026</p>
+  <p class="sub">Última actualización: 7 de diciembre de 2026</p>
+  <nav class="indice" aria-label="En esta página"><strong>En esta página</strong><a href="#quien-es-el-responsable">Quién es el responsable</a><a href="#tus-datos-viven-en-tu-telefono">Tus datos viven en tu teléfono</a><a href="#si-entras-con-tu-cuenta">Si entras con tu cuenta</a><a href="#si-compartes-un-viaje">Si compartes un viaje</a><a href="#servicios-que-usa-la-app">Servicios que usa la app</a><a href="#ciclos" data-app="ciclos">Ciclos</a><a href="#finanzas" data-app="finanzas">Finanzas</a><a href="#lo-que-no-hacemos">Lo que no hacemos</a><a href="#cuanto-tiempo-los-guardamos">Cuánto tiempo los guardamos</a><a href="#tus-derechos">Tus derechos</a><a href="#menores-de-edad">Menores de edad</a><a href="#seguridad">Seguridad</a><a href="#cambios-a-este-aviso">Cambios a este aviso</a></nav>
 
-  <p>Este aviso explica qué datos usan las apps de Mesura, empezando por <strong>Viajes</strong>, para qué y cómo puedes controlarlos. La idea es simple: tus datos son tuyos, se usan solo para que la app funcione y nunca se venden.</p>
+  <p>Este aviso explica qué datos usan las apps de Mesura (<strong data-app="viajes">Viajes</strong>, <strong data-app="ciclos">Ciclos</strong> y <strong data-app="finanzas">Finanzas</strong>), para qué y cómo puedes controlarlos. La idea es simple: tus datos son tuyos, se usan solo para que la app funcione y nunca se venden.</p>
 
-  <h2>Quién es el responsable</h2>
+  <h2 id="quien-es-el-responsable">Quién es el responsable</h2>
   <p>Felipe Sierra Borunda, desarrollador de Mesura, en México. Contacto: <a href="mailto:felipesierraborunda@gmail.com">felipesierraborunda@gmail.com</a>.</p>
 
-  <h2>Tus datos viven en tu teléfono</h2>
+  <h2 id="tus-datos-viven-en-tu-telefono">Tus datos viven en tu teléfono</h2>
   <p>Para crear planes y viajes necesitas una cuenta. Todo lo que haces se guarda primero en tu dispositivo, para que la app sea rápida y funcione sin internet, y además se respalda en línea en tu cuenta.</p>
   <ul>
     <li>Cada cuenta tiene su propia copia en el dispositivo. Si otra persona entra con su cuenta en el mismo teléfono, no ve tus viajes.</li>
@@ -30,7 +39,7 @@
     <li>El historial de <em>Movimientos</em> (lo que creaste, editaste o borraste en la última semana, para poder regresarlo) y tu ciudad de origen se guardan solo en tu teléfono.</li>
   </ul>
 
-  <h2>Si entras con tu cuenta</h2>
+  <h2 id="si-entras-con-tu-cuenta">Si entras con tu cuenta</h2>
   <p>Tu cuenta sirve para guardar tus viajes en línea y recuperarlos en otro dispositivo. Puedes entrar con Google (y, más adelante, con Apple). Al hacerlo recibimos:</p>
   <ul>
     <li><strong>De tu cuenta:</strong> tu nombre, tu correo, tu foto de perfil (si tu cuenta tiene una) y un identificador de usuario. La foto solo se muestra en tu perfil dentro de la app. Si usas Apple y eliges ocultar tu correo, recibimos el correo de reenvío que Apple genera. No recibimos tu contraseña.</li>
@@ -39,10 +48,10 @@
   <p><strong>Tu perfil de viajero</strong> (nombre, foto, de dónde eres y tus estadísticas: viajes, países, ciudades y días) por ahora solo lo ves tú. Si en el futuro se puede compartir con otras personas, será opcional y te lo preguntaremos antes.</p>
   <p>Estos datos se guardan en <a href="https://supabase.com/privacy">Supabase</a>, nuestro proveedor de base de datos, en servidores ubicados en Estados Unidos. Cada cuenta solo puede leer y cambiar sus propios viajes.</p>
 
-  <h2>Si compartes un viaje</h2>
+  <h2 id="si-compartes-un-viaje">Si compartes un viaje</h2>
   <p>Con <em>Exportar viaje</em> creas un archivo con el itinerario (días, lugares, horarios, precios y monedas) y tu nombre, para que quien lo reciba sepa de quién es. Lo personal (maleta, valoración y notas) no se incluye. Tú decides a quién mandarlo y por dónde; nosotros no recibimos ese archivo.</p>
 
-  <h2>Servicios que usa la app</h2>
+  <h2 id="servicios-que-usa-la-app">Servicios que usa la app</h2>
   <p>Para algunas funciones la app consulta servicios externos. Ninguno recibe tu nombre ni tu correo:</p>
   <ul>
     <li><strong>Mapas de Apple:</strong> para buscar lugares y calcular tiempos de traslado. Apple recibe lo que buscas y los puntos de la ruta.</li>
@@ -51,17 +60,37 @@
     <li><strong>ExchangeRate-API (open.er-api.com):</strong> para los tipos de cambio. Recibe solo el código de la moneda, por ejemplo MXN.</li>
   </ul>
 
-  <h2>Lo que no hacemos</h2>
+  <h2 id="ciclos" data-app="ciclos">Ciclos</h2>
+  <p>Ciclos funciona sin cuenta. Tus listas, tareas, pasos, eventos, cumpleaños y notas se guardan en un archivo <code>ciclos.json</code> en tu dispositivo o en la carpeta de iCloud Drive que tú elijas; ahí no recibimos nada.</p>
+  <ul>
+    <li><strong>Si entras con tu cuenta de Mesura</strong> (opcional), lo que escribes en Ciclos se respalda en línea en Supabase, igual que en Viajes, para verlo en tus otros dispositivos. Recibimos los mismos datos de tu cuenta descritos arriba.</li>
+    <li><strong>Recordatorios:</strong> los avisos se programan en tu propio dispositivo; no pasan por nuestros servidores.</li>
+    <li><strong>Bloqueo con Face ID:</strong> lo revisa tu dispositivo. Nunca recibimos tu cara ni tu huella.</li>
+    <li>Cerrar sesión deja tus datos en el dispositivo. Eliminar tu cuenta borra también tus datos de Ciclos en línea.</li>
+  </ul>
+
+  <h2 id="finanzas" data-app="finanzas">Finanzas</h2>
+  <p>Finanzas funciona sin cuenta. Lo que anotas (gastos, ingresos, apartados, periodos y tarjetas: nombre, color, día de corte y de pago; <strong>nunca números de tarjeta ni claves de tu banco</strong>) se guarda en archivos en tu dispositivo o en la carpeta de iCloud Drive que tú elijas; ahí no recibimos nada. La app no se conecta a tu banco ni mueve dinero real.</p>
+  <ul>
+    <li><strong>Si entras con tu cuenta de Mesura</strong> (opcional), se guarda en línea en Supabase una copia de tus datos de Finanzas (los mismos archivos que tienes en tu dispositivo), para que puedas recuperarlos en otro dispositivo. Cada cuenta solo puede leer su propia copia. Recibimos los mismos datos de tu cuenta descritos arriba.</li>
+    <li><strong>Inversiones:</strong> si registras acciones o cuentas en dólares, la app consulta Yahoo Finanzas (precios de las claves que registraste, por ejemplo NVDA, y el tipo de cambio) y ExchangeRate-API. Reciben solo esas claves, nunca tus montos, tu nombre ni tu correo.</li>
+    <li><strong>Pagos con Wallet:</strong> si configuras el Atajo, iOS le pasa a la app el comercio, el monto y el nombre de la tarjeta de cada pago; se guardan solo en tus datos.</li>
+    <li><strong>Notificaciones y bloqueo con Face ID:</strong> se programan y se revisan en tu dispositivo.</li>
+    <li>Cerrar sesión deja tus datos en el dispositivo. Eliminar tu cuenta borra también la copia en línea de Finanzas.</li>
+    <li>Finanzas es una herramienta para organizar tu dinero personal: no es un banco ni da asesoría financiera.</li>
+  </ul>
+
+  <h2 id="lo-que-no-hacemos">Lo que no hacemos</h2>
   <ul>
     <li>No vendemos ni rentamos tus datos.</li>
     <li>No mostramos publicidad ni usamos tus datos para anunciarte nada.</li>
     <li>No usamos herramientas de análisis ni rastreo de terceros.</li>
   </ul>
 
-  <h2>Cuánto tiempo los guardamos</h2>
+  <h2 id="cuanto-tiempo-los-guardamos">Cuánto tiempo los guardamos</h2>
   <p>Mientras tengas tu cuenta. Si borras un viaje, se borra también de la copia en línea. Si eliminas tu cuenta, se borran al momento tu cuenta, todos tus viajes en línea y su copia en el teléfono. Si solo borras la app, se borran las copias del teléfono, pero tu cuenta y tus viajes en línea siguen hasta que la elimines.</p>
 
-  <h2>Tus derechos</h2>
+  <h2 id="tus-derechos">Tus derechos</h2>
   <p>Puedes acceder a tus datos, corregirlos, cancelarlos u oponerte a su uso (derechos ARCO), y revocar tu consentimiento:</p>
   <ul>
     <li><strong>Desde la app:</strong> en Ajustes › tu perfil › engrane (⚙︎) puedes <em>Exportar mis viajes</em> en un archivo, <em>Cerrar sesión</em> o <em>Eliminar cuenta</em>, que borra tu cuenta y todos tus viajes al momento.</li>
@@ -69,18 +98,29 @@
   </ul>
   <p>También puedes quitar el acceso de Mesura desde la configuración de tu cuenta de Google o de Apple.</p>
 
-  <h2>Menores de edad</h2>
+  <h2 id="menores-de-edad">Menores de edad</h2>
   <p>Las apps no están dirigidas a menores de 13 años y no recopilamos a sabiendas datos de ellos. Si crees que un menor nos dio datos, escríbenos y los borramos.</p>
 
-  <h2>Seguridad</h2>
+  <h2 id="seguridad">Seguridad</h2>
   <p>Las conexiones van cifradas (HTTPS). Tu sesión se guarda en el Llavero de tu dispositivo y en la base de datos cada usuario solo tiene acceso a sus propios datos. Ningún sistema es infalible, pero cuidamos tus datos como si fueran nuestros.</p>
 
-  <h2>Cambios a este aviso</h2>
+  <h2 id="cambios-a-este-aviso">Cambios a este aviso</h2>
   <p>Si cambiamos algo importante, actualizaremos esta página y la fecha de arriba, y lo avisaremos en la app.</p>
-
-  <footer>
-    Mesura · <a href="./">Inicio</a> · <a href="condiciones.html">Condiciones del servicio</a>
-  </footer>
 </main>
+<footer class="pie">
+  <div class="contenedor">
+    <div class="columnas">
+      <div>
+        <a class="marca" href="./"><img src="img/logo.svg" alt="">Mesura</a>
+        <p style="margin-top:12px;max-width:34ch">Apps claras y privadas para ordenar tu tiempo, tu dinero y tus planes.</p>
+      </div>
+      <div><h4>Apps</h4><ul data-menu-apps></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="./#nosotros">Nosotros</a></li><li><a href="./#privacidad">Seguridad</a></li><li><a href="./#contacto">Contacto</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="privacidad.html">Aviso de privacidad</a></li><li><a href="condiciones.html">Condiciones</a></li></ul></div>
+    </div>
+    <div class="legal">© <span data-anio>2026</span> Mesura. Hecho en México.</div>
+  </div>
+</footer>
+<script src="apps.js"></script>
 </body>
 </html>
