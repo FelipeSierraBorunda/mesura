@@ -98,6 +98,14 @@ window.MESURA = {
       </div>
     </section>`).join("");
 
+  // Bloques con el color de su app (páginas legales): <div data-app-color="finanzas"> … <span data-app-icono>
+  document.querySelectorAll("[data-app-color]").forEach((el) => {
+    const a = M.apps.find((x) => x.id === el.dataset.appColor);
+    if (!a) { el.remove(); return; }
+    el.style.setProperty("--c", a.color); el.style.setProperty("--c2", a.claro);
+    el.querySelectorAll("[data-app-icono]").forEach((i) => { i.innerHTML = svg(a.icono, 22); });
+  });
+
   // Menú y pie
   document.querySelectorAll("[data-menu-apps]").forEach((el) => {
     el.innerHTML = M.apps.map((a) => `<li><a href="./#${a.id}">${esc(nombre(a))}</a></li>`).join("");
